@@ -29,11 +29,6 @@ I specialize in bridging the gap between advanced **AI algorithms** and real-wor
 
 ---
 
-## 📊 GitHub Stats
-![Sissi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sissi-lu&show_icons=true&theme=transparent&hide_border=true&title_color=007bff)
-
----
-
 ## 📫 Get in Touch
 * **Personal Website**: [https://sissi-lu.github.io](https://sissi-lu.github.io)
 * **Research Focus**: Computer Vision, AI Agents, Quantitative Analysis.
