@@ -1,13 +1,12 @@
 # Hi there, I'm Sissi! 👋 
 
 ### 🎓 Postdoc Researcher in Computer Vision & Medical Imaging
-I specialize in bridging the gap between advanced **AI algorithms** and real-world **surgical/financial applications**. Currently, my research focuses on 3D reconstruction and scene understanding in minimally invasive surgery.
+I specialize in bridging the gap between advanced **AI algorithms** and real-world **surgical applications**. Currently, my research focuses on 3D reconstruction and scene understanding in minimally invasive surgery.
 
 ---
 
 ## 🛠 Tech Stack & Research Interests
 * **Medical AI**: 3D Surgical Scene Reconstruction, Depth Estimation (Retinal/Abdominal), SLAM.
-* **Quantitative Finance**: Systematic Trading Frameworks, Data Mining with Tushare, Backtesting Strategies.
 * **Core Tools**: `Python`, `PyTorch`, `OpenCV`, `C++`, `Git`, `Linux`.
 
 ---
